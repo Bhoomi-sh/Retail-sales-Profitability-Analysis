@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Furniture Product 01,Furniture,332.82,251.36
+2,Home & Kitchen Product 02,Office Supplies,97.46,45.13
+3,Furniture Product 03,Office Supplies,315.1,145.63
+4,Technology Product 04,Office Supplies,388.44,175.41
+5,Home & Kitchen Product 05,Technology,66.39,43.61
+6,Furniture Product 06,Furniture,279.56,159.54
+7,Office Supplies Product 07,Technology,50.03,34.96
+8,Furniture Product 08,Office Supplies,328.77,217.53
+9,Home & Kitchen Product 09,Home & Kitchen,45.35,24.49
+10,Home & Kitchen Product 10,Home & Kitchen,421.69,313.49
+11,Home & Kitchen Product 11,Furniture,68.73,47.73
+12,Office Supplies Product 12,Home & Kitchen,431.83,223.43
+13,Home & Kitchen Product 13,Home & Kitchen,361.99,199.5
+14,Office Supplies Product 14,Office Supplies,270.41,144.18
+15,Furniture Product 15,Home & Kitchen,353.92,168.73
+16,Furniture Product 16,Office Supplies,359.44,170.09
+17,Technology Product 17,Office Supplies,426.14,322.59
+18,Office Supplies Product 18,Furniture,120.0,69.32
+19,Technology Product 19,Home & Kitchen,268.81,149.99
+20,Technology Product 20,Home & Kitchen,50.01,34.14
+21,Office Supplies Product 21,Office Supplies,280.35,173.56
+22,Office Supplies Product 22,Furniture,83.71,63.37
+23,Technology Product 23,Technology,257.71,180.63
+24,Office Supplies Product 24,Home & Kitchen,261.01,154.67
+25,Furniture Product 25,Furniture,213.97,118.86
+26,Technology Product 26,Furniture,239.0,185.27
+27,Office Supplies Product 27,Home & Kitchen,345.65,234.49
+28,Office Supplies Product 28,Furniture,361.27,275.44
+29,Furniture Product 29,Technology,225.53,104.34
+30,Office Supplies Product 30,Office Supplies,273.02,198.26
